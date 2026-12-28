@@ -957,11 +957,22 @@ footer {
   .nav-right .btn-primary { display: none; }
   .hero { padding: 100px 0 56px; }
 }
+/* WCAG AA kontrasts */
+.section-eyebrow,.benefit-tag,.hiw-num,.api-step-num,.lc-tag.tag-green{color:#0f7a36!important}
+.nav-links a:not(:hover):not(.nav-cta),.lang-btn:not(.active),.footer-copy,.footer-links a:not(:hover){color:#66665f}
+.benefit-card p,.hiw-card p,.lc-body{color:#666}
+.lc-tag.tag-red{color:#c53030}
+.map-audio-s{color:rgba(255,255,255,.62)}.map-foot span{color:rgba(255,255,255,.6)}.dash-bar span{color:rgba(255,255,255,.62)}.dash-live{color:rgba(255,255,255,.6)}
+.dash-section .section-eyebrow{color:#1DB954!important}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip-link{position:absolute;left:-9999px;top:8px;z-index:10000;background:#fff;color:#000;padding:11px 16px;border-radius:6px;font-weight:600}.skip-link:focus{left:8px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid #1DB954!important;outline-offset:2px}
 </style>
 </head>
 <body>
 
 <!-- Nav -->
+<a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
 <nav>
   <a href="#" class="nav-logo" aria-label="Pause &amp; Pass"><span class="brand-word">Pause</span><svg class="brand-mark" viewBox="0 0 92 100" aria-hidden="true" focusable="false"><circle cx="46" cy="50" r="40" fill="rgba(29,185,84,.12)" stroke="#1DB954" stroke-width="4" stroke-dasharray="7 7" stroke-linecap="round"/><rect x="32" y="33" width="10" height="34" rx="5" fill="#1DB954"/><rect x="50" y="33" width="10" height="34" rx="5" fill="#1DB954"/></svg><span class="brand-pass"><span class="brand-waves" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="brand-word">Pass</span></span></a>
   <div class="nav-links">
@@ -980,6 +991,7 @@ footer {
 </nav>
 
 <!-- Hero -->
+<main id="main" tabindex="-1">
 <section class="hero">
   <div class="container">
     <div class="hero-inner">
@@ -1270,7 +1282,7 @@ footer {
         </tbody>
       </table>
     </div>
-    <p style="margin-top:18px;font-size:13px;color:#888;line-height:1.6;" data-i18n="cap_note">Zone entry is evaluated using configurable buffers and location-confidence rules to reduce false triggers near crossing boundaries.</p>
+    <p style="margin-top:18px;font-size:13px;color:#666;line-height:1.6;" data-i18n="cap_note">Zone entry is evaluated using configurable buffers and location-confidence rules to reduce false triggers near crossing boundaries.</p>
 
     <!-- Three integration steps -->
     <div class="api-steps reveal">
@@ -1337,7 +1349,7 @@ footer {
         <div style="font-size:13px;color:#666;line-height:1.65;" data-i18n="trust_i6_b">We publish accuracy notes and platform limitations openly.</div>
       </div>
     </div>
-    <p style="margin-top:22px;font-size:13px;color:#888;" data-i18n="trust_note">Data-protection and security questionnaires: <span style="color:var(--ink);font-weight:600;">hello@pauseandpass.com</span></p>
+    <p style="margin-top:22px;font-size:13px;color:#666;" data-i18n="trust_note">Data-protection and security questionnaires: <span style="color:var(--ink);font-weight:600;">hello@pauseandpass.com</span></p>
   </div>
 </section>
 
@@ -1436,13 +1448,21 @@ footer {
       </div>
 
       <form class="contact-form pilot-form" onsubmit="handleContactSubmit(event)">
-        <input class="contact-input" type="text" name="company" data-i18n-ph="pf_company" placeholder="Company name" required/>
-        <input class="contact-input" type="text" name="location" data-i18n-ph="pf_location" placeholder="Country / city"/>
-        <select class="contact-input" name="vehicles"><option value="" disabled selected data-i18n="pf_v0">Vehicle type</option><option value="E-scooters" data-i18n="pf_v1">E-scooters</option><option value="Self-propelled bicycles" data-i18n="pf_v2">Self-propelled bicycles</option><option value="E-bikes" data-i18n="pf_v3">E-bikes</option><option value="E-mopeds" data-i18n="pf_v4">E-mopeds</option><option value="Mixed fleet" data-i18n="pf_v5">Mixed fleet</option></select>
-        <input class="contact-input" type="text" name="fleet_size" data-i18n-ph="pf_fleet" placeholder="Approx. fleet size"/>
-        <select class="contact-input" name="platform"><option value="" disabled selected data-i18n="pf_p0">App platform</option><option value="iOS + Android" data-i18n="pf_p1">iOS + Android</option><option value="iOS only" data-i18n="pf_p2">iOS only</option><option value="Android only" data-i18n="pf_p3">Android only</option><option value="Other" data-i18n="pf_p4">Other</option></select>
-        <input class="contact-input" type="text" name="start" data-i18n-ph="pf_start" placeholder="Preferred pilot start (e.g. Q1 2027)"/>
-        <input class="contact-input" type="text" name="contact_person" data-i18n-ph="pf_contact" placeholder="Contact person"/>
+        <label class="sr-only" for="pf-company" data-i18n="pf_company">Company name</label>
+        <input class="contact-input" type="text" name="company" id="pf-company" data-i18n-ph="pf_company" placeholder="Company name" required/>
+        <label class="sr-only" for="pf-location" data-i18n="pf_location">Country / city</label>
+        <input class="contact-input" type="text" name="location" id="pf-location" data-i18n-ph="pf_location" placeholder="Country / city"/>
+        <label class="sr-only" for="pf-vehicles" data-i18n="pf_v0">Vehicle type</label>
+        <select class="contact-input" name="vehicles" id="pf-vehicles"><option value="" disabled selected data-i18n="pf_v0">Vehicle type</option><option value="E-scooters" data-i18n="pf_v1">E-scooters</option><option value="Self-propelled bicycles" data-i18n="pf_v2">Self-propelled bicycles</option><option value="E-bikes" data-i18n="pf_v3">E-bikes</option><option value="E-mopeds" data-i18n="pf_v4">E-mopeds</option><option value="Mixed fleet" data-i18n="pf_v5">Mixed fleet</option></select>
+        <label class="sr-only" for="pf-fleet_size" data-i18n="pf_fleet">Approx. fleet size</label>
+        <input class="contact-input" type="text" name="fleet_size" id="pf-fleet_size" data-i18n-ph="pf_fleet" placeholder="Approx. fleet size"/>
+        <label class="sr-only" for="pf-platform" data-i18n="pf_p0">App platform</label>
+        <select class="contact-input" name="platform" id="pf-platform"><option value="" disabled selected data-i18n="pf_p0">App platform</option><option value="iOS + Android" data-i18n="pf_p1">iOS + Android</option><option value="iOS only" data-i18n="pf_p2">iOS only</option><option value="Android only" data-i18n="pf_p3">Android only</option><option value="Other" data-i18n="pf_p4">Other</option></select>
+        <label class="sr-only" for="pf-start" data-i18n="pf_start">Preferred pilot start (e.g. Q1 2027)</label>
+        <input class="contact-input" type="text" name="start" id="pf-start" data-i18n-ph="pf_start" placeholder="Preferred pilot start (e.g. Q1 2027)"/>
+        <label class="sr-only" for="pf-contact_person" data-i18n="pf_contact">Contact person</label>
+        <input class="contact-input" type="text" name="contact_person" id="pf-contact_person" data-i18n-ph="pf_contact" placeholder="Contact person"/>
+        <label class="sr-only" for="contactEmail" data-i18n="pf_email">Work email</label>
         <input class="contact-input" type="email" name="email" id="contactEmail" data-i18n-ph="pf_email" placeholder="Work email" required/>
         <button type="submit" class="btn-contact" data-i18n="cta_btn">Request a pilot →</button>
         <p class="contact-note form-privacy" data-i18n="form_privacy">We use these details to reply to your pilot request and discuss a pilot with you. See our <a class="privacy-link" href="privacy.html">Privacy notice</a>.</p>
@@ -1455,6 +1475,7 @@ footer {
 
 
 <!-- Footer -->
+</main>
 <footer>
   <div class="container">
     <div class="footer-inner">
@@ -1593,6 +1614,7 @@ footer {
 // ── i18n Translation System ──────────────────────────────────────────────
 const translations = {
   en: {
+    skip: 'Skip to content',
     // Nav
     nav_how: 'How it works',
     nav_pricing: 'Pricing', nav_dash: 'Dashboard', nav_faq: 'FAQ',
@@ -1777,6 +1799,7 @@ const translations = {
     footer_ca: 'For pedestrians and cyclists: CrossAware →',
   },
   lv: {
+    skip: 'Pāriet uz saturu',
     // Nav
     nav_how: 'Kā tas darbojas',
     nav_pricing: 'Cenas', nav_dash: 'Vadības panelis', nav_faq: 'BUJ',
