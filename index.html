@@ -7,6 +7,7 @@
 <!-- Cloudflare email obfuscation disabled -->
 <meta http-equiv="Content-Security-Policy" content="script-src 'self' 'unsafe-inline'"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="theme-color" content="#ffffff"/>
 <title>Pause & Pass: Audio-safety plugin for micromobility fleets</title>
 <meta name="description" content="White-label plugin for micromobility rider apps: pauses or lowers audio in mapped risk zones and keeps an audit trail of every intervention."/>
 <meta name="robots" content="index, follow"/>
@@ -281,7 +282,7 @@ nav {
   font-size: 14px; color: var(--grey3); text-decoration: none;
   font-weight: 500; transition: color 0.2s;
 }
-.nav-links a:hover { color: var(--ink); }
+@media (hover: hover) and (pointer: fine) { .nav-links a:hover { color: var(--ink); } }
 
 .nav-right { display: flex; gap: 12px; align-items: center; }
 
@@ -292,7 +293,7 @@ nav {
   font-family: 'Geist', sans-serif; text-decoration: none;
   transition: all 0.2s;
 }
-.btn-outline:hover { border-color: var(--black); }
+@media (hover: hover) and (pointer: fine) { .btn-outline:hover { border-color: var(--black); } }
 
 .btn-primary {
   background: var(--black); color: var(--white);
@@ -301,7 +302,7 @@ nav {
   font-family: 'Geist', sans-serif; text-decoration: none;
   transition: all 0.2s;
 }
-.btn-primary:hover { background: #2A2A2A; transform: translateY(-1px); }
+@media (hover: hover) and (pointer: fine) { .btn-primary:hover { background: #2A2A2A; transform: translateY(-1px); } }
 
 /* ── Hero ── */
 .hero {
@@ -367,7 +368,7 @@ nav {
   display: inline-flex; align-items: center; gap: 8px;
   transition: all 0.2s;
 }
-.btn-hero:hover { background: #222; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.15); }
+@media (hover: hover) and (pointer: fine) { .btn-hero:hover { background: #222; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.15); } }
 
 .hero-note { font-size: 13px; color: var(--grey3); }
 .hero-mission { font-size: 16px; font-weight: 500; line-height: 1.5; color: rgba(255,255,255,0.88); margin: -4px 0 16px; max-width: 460px; }
@@ -510,7 +511,7 @@ nav {
   display: flex; align-items: center; gap: 7px;
   transition: all 0.2s;
 }
-.logo-chip:hover { border-color: var(--black); color: var(--black); transform: translateY(-1px); }
+@media (hover: hover) and (pointer: fine) { .logo-chip:hover { border-color: var(--black); color: var(--black); transform: translateY(-1px); } }
 .logo-chip .chip-dot { width: 8px; height: 8px; border-radius: 50%; }
 
 /* ── Stats strip ── */
@@ -531,7 +532,7 @@ nav {
   position: relative; overflow: hidden;
   transition: background 0.3s;
 }
-.stat-box:hover { background: #111; }
+@media (hover: hover) and (pointer: fine) { .stat-box:hover { background: #111; } }
 
 .stat-box::after {
   content: '';
@@ -540,7 +541,7 @@ nav {
   transform: scaleX(0); transform-origin: left;
   transition: transform 0.4s ease;
 }
-.stat-box:hover::after { transform: scaleX(1); }
+@media (hover: hover) and (pointer: fine) { .stat-box:hover::after { transform: scaleX(1); } }
 
 .stat-num {
   font-size: clamp(36px, 4vw, 52px);
@@ -594,7 +595,7 @@ nav {
   padding: 20px 24px; display: flex; gap: 16px; align-items: flex-start;
   transition: all 0.3s; cursor: default;
 }
-.liability-card:hover { border-color: var(--black); box-shadow: 0 4px 16px rgba(0,0,0,0.06); transform: translateX(4px); }
+@media (hover: hover) and (pointer: fine) { .liability-card:hover { border-color: var(--black); box-shadow: 0 4px 16px rgba(0,0,0,0.06); transform: translateX(4px); } }
 
 .lc-icon { font-size: 24px; flex-shrink: 0; margin-top: 2px; }
 .lc-title { font-size: 15px; font-weight: 600; color: var(--black); margin-bottom: 4px; }
@@ -622,7 +623,7 @@ nav {
   background: var(--white); padding: 40px 32px;
   position: relative; transition: background 0.3s;
 }
-.api-step:hover { background: #FAFAFA; }
+@media (hover: hover) and (pointer: fine) { .api-step:hover { background: #FAFAFA; } }
 
 .api-step-num {
   font-size: 11px; font-weight: 700; color: var(--green2);
@@ -660,7 +661,7 @@ nav {
   background: var(--white); padding: 36px 28px;
   transition: background 0.3s;
 }
-.benefit-card:hover { background: var(--grey1); }
+@media (hover: hover) and (pointer: fine) { .benefit-card:hover { background: var(--grey1); } }
 
 .bc-icon {
   width: 48px; height: 48px; border-radius: 12px;
@@ -708,6 +709,7 @@ nav {
   background: var(--black); border-radius: 24px;
   padding: 80px 60px; position: relative; overflow: hidden;
 }
+@media (max-width: 600px) { .cta-box { padding-left: 24px; padding-right: 24px; } }
 
 .cta-box::before {
   content: '';
@@ -748,7 +750,7 @@ nav {
   font-family: 'Geist', sans-serif; white-space: nowrap;
   transition: all 0.2s;
 }
-.btn-contact:hover { background: #1ed760; transform: translateY(-1px); }
+@media (hover: hover) and (pointer: fine) { .btn-contact:hover { background: #1ed760; transform: translateY(-1px); } }
 
 .contact-note { font-size: 12px; color: rgba(255,255,255,0.3); }
 .contact-note a { color: rgba(255,255,255,0.6); text-decoration: underline; }
@@ -774,7 +776,7 @@ footer {
 .footer-copy { font-size: 13px; color: var(--grey3); }
 .footer-links { display: flex; flex-wrap: wrap; gap: 8px 24px; }
 .footer-links a { font-size: 13px; color: var(--grey3); text-decoration: none; transition: color 0.2s; }
-.footer-links a:hover { color: var(--ink); }
+@media (hover: hover) and (pointer: fine) { .footer-links a:hover { color: var(--ink); } }
 
 /* ── Urban Mobility Incubator 2026 (EIT Urban Mobility): balti logotipi uz tumšā fona ── */
 .supported-by { background: var(--black); border-top: 1px solid rgba(255,255,255,0.08); padding: 48px 24px; text-align: center; }
@@ -782,7 +784,7 @@ footer {
 .supported-label a { color: inherit; }
 .supported-logos { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 56px; }
 .supporter { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; opacity: 0.85; transition: opacity 0.2s; }
-.supporter:hover { opacity: 1; }
+@media (hover: hover) and (pointer: fine) { .supporter:hover { opacity: 1; } }
 .supporter img { height: 34px; width: auto; display: block; }
 .team-line { margin: 28px auto 0; max-width: 640px; font-size: 13px; line-height: 1.6; color: rgba(255,255,255,0.7); }
 @media (max-width: 640px) { .supported-logos { gap: 32px; flex-direction: column; } .supporter img { height: 30px; } }
@@ -845,9 +847,9 @@ footer {
 .hero-sub strong { color: #fff; font-weight: 500; }
 .hero-eyebrow { background: rgba(29,185,84,0.1); border-color: rgba(29,185,84,0.3); color: var(--green); }
 .hero .btn-hero { background: var(--green); color: #0A0A0A; }
-.hero .btn-hero:hover { background: #1ed760; box-shadow: 0 8px 24px rgba(29,185,84,0.25); }
+@media (hover: hover) and (pointer: fine) { .hero .btn-hero:hover { background: #1ed760; box-shadow: 0 8px 24px rgba(29,185,84,0.25); } }
 .hero .btn-outline { color: #fff !important; border-color: rgba(255,255,255,0.25); }
-.hero .btn-outline:hover { border-color: #fff; }
+@media (hover: hover) and (pointer: fine) { .hero .btn-outline:hover { border-color: #fff; } }
 .hero-note { color: rgba(255,255,255,0.45); }
 .hero [style*="color:#555"] { color: rgba(255,255,255,0.65) !important; }
 .stats-strip { border-top: 1px solid rgba(255,255,255,0.08); }
@@ -980,6 +982,12 @@ footer {
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .skip-link{position:absolute;left:-9999px;top:8px;z-index:10000;background:#fff;color:#000;padding:11px 16px;border-radius:6px;font-weight:600}.skip-link:focus{left:8px}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid #1DB954!important;outline-offset:2px}
+
+/* Touch devices */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+button, a, summary, select { touch-action: manipulation; }
+button { -webkit-user-select: none; user-select: none; }
+@media (pointer: coarse) { .contact-input { font-size: 16px; } }
 </style>
 </head>
 <body>
@@ -1472,8 +1480,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
         <input class="contact-input" type="text" name="fleet_size" id="pf-fleet_size" data-i18n-ph="pf_fleet" placeholder="Approx. fleet size"/>
         <label class="sr-only" for="pf-platform" data-i18n="pf_p0">App platform</label>
         <select class="contact-input" name="platform" id="pf-platform"><option value="" disabled selected data-i18n="pf_p0">App platform</option><option value="iOS + Android" data-i18n="pf_p1">iOS + Android</option><option value="iOS only" data-i18n="pf_p2">iOS only</option><option value="Android only" data-i18n="pf_p3">Android only</option><option value="Other" data-i18n="pf_p4">Other</option></select>
-        <label class="sr-only" for="pf-start" data-i18n="pf_start">Preferred pilot start (e.g. Q1 2027)</label>
-        <input class="contact-input" type="text" name="start" id="pf-start" data-i18n-ph="pf_start" placeholder="Preferred pilot start (e.g. Q1 2027)"/>
+        <label class="sr-only" for="pf-start" data-i18n="pf_start">Pilot start (e.g. Q1 2027)</label>
+        <input class="contact-input" type="text" name="start" id="pf-start" data-i18n-ph="pf_start" placeholder="Pilot start (e.g. Q1 2027)"/>
         <label class="sr-only" for="pf-contact_person" data-i18n="pf_contact">Contact person</label>
         <input class="contact-input" type="text" name="contact_person" id="pf-contact_person" data-i18n-ph="pf_contact" placeholder="Contact person"/>
         <label class="sr-only" for="contactEmail" data-i18n="pf_email">Work email</label>
@@ -1696,7 +1704,7 @@ const translations = {
     kpi5: 'Missed interventions',
     kpi6: 'Incident / complaint trend*',
     kpi7: 'Team readiness',
-    pf_company: 'Company name', pf_location: 'Country / city', pf_fleet: 'Approx. fleet size', pf_contact: 'Contact person', pf_email: 'Work email', pf_start: 'Preferred pilot start (e.g. Q1 2027)', pf_v0: 'Vehicle type', pf_v1: 'E-scooters', pf_v2: 'Self-propelled bicycles', pf_v3: 'E-bikes', pf_v4: 'E-mopeds', pf_v5: 'Mixed fleet', pf_p0: 'App platform', pf_p1: 'iOS + Android', pf_p2: 'iOS only', pf_p3: 'Android only', pf_p4: 'Other',
+    pf_company: 'Company name', pf_location: 'Country / city', pf_fleet: 'Approx. fleet size', pf_contact: 'Contact person', pf_email: 'Work email', pf_start: 'Pilot start (e.g. Q1 2027)', pf_v0: 'Vehicle type', pf_v1: 'E-scooters', pf_v2: 'Self-propelled bicycles', pf_v3: 'E-bikes', pf_v4: 'E-mopeds', pf_v5: 'Mixed fleet', pf_p0: 'App platform', pf_p1: 'iOS + Android', pf_p2: 'iOS only', pf_p3: 'Android only', pf_p4: 'Other',
     cta_success: '✅ Your email app should now open with the request filled in. Press send and we will reply with a pilot quote. If nothing opened, email us at hello@pauseandpass.com.',
     cta_note: 'Or email us directly at <span style="color:rgba(255,255,255,0.6)">hello@pauseandpass.com</span>',
     contact_title: 'Get in touch',
@@ -1881,7 +1889,7 @@ const translations = {
     kpi5: 'Neizpildītās intervences',
     kpi6: 'Incidentu / sūdzību dinamika*',
     kpi7: 'Komandas gatavība',
-    pf_company: 'Uzņēmuma nosaukums', pf_location: 'Valsts / pilsēta', pf_fleet: 'Aptuvenais flotes izmērs', pf_contact: 'Kontaktpersona', pf_email: 'Darba e-pasts', pf_start: 'Vēlamais pilota sākums (piem., 2027. g. 1. cet.)', pf_v0: 'Transportlīdzekļu veids', pf_v1: 'Elektroskrejriteņi', pf_v2: 'Pašgājēji velosipēdi', pf_v3: 'E-velosipēdi', pf_v4: 'E-mopēdi', pf_v5: 'Jaukta flote', pf_p0: 'Lietotnes platforma', pf_p1: 'iOS + Android', pf_p2: 'Tikai iOS', pf_p3: 'Tikai Android', pf_p4: 'Cits',
+    pf_company: 'Uzņēmuma nosaukums', pf_location: 'Valsts / pilsēta', pf_fleet: 'Aptuvenais flotes izmērs', pf_contact: 'Kontaktpersona', pf_email: 'Darba e-pasts', pf_start: 'Sākums (piem., 2027. g.)', pf_v0: 'Transportlīdzekļu veids', pf_v1: 'Elektroskrejriteņi', pf_v2: 'Pašgājēji velosipēdi', pf_v3: 'E-velosipēdi', pf_v4: 'E-mopēdi', pf_v5: 'Jaukta flote', pf_p0: 'Lietotnes platforma', pf_p1: 'iOS + Android', pf_p2: 'Tikai iOS', pf_p3: 'Tikai Android', pf_p4: 'Cits',
     cta_success: '✅ Tagad jāatveras jūsu e-pasta lietotnei ar aizpildītu pieteikumu. Nospiediet „Sūtīt“, un mēs atbildēsim ar pilota piedāvājumu. Ja nekas neatvērās, rakstiet uz hello@pauseandpass.com.',
     cta_note: 'Vai rakstiet mums tieši uz <span style="color:rgba(255,255,255,0.6)">hello@pauseandpass.com</span>',
     contact_title: 'Sazinieties ar mums',
