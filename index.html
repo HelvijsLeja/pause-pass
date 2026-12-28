@@ -957,6 +957,19 @@ footer {
   .nav-right .btn-primary { display: none; }
   .hero { padding: 100px 0 56px; }
 }
+/* Phones: "Request a pilot" in the header once the hero button has scrolled away */
+.nav-pilot { display: none; }
+@media (max-width: 600px) {
+  nav.show-cta .nav-pilot { display: inline-flex; align-items: center; min-height: 36px; padding: 0 12px; border-radius: 8px; background: var(--black); color: var(--white); font-size: 13px; font-weight: 600; white-space: nowrap; text-decoration: none; }
+  nav.show-cta .nav-right { gap: 8px; }
+  nav.show-cta .lang-btn { padding: 5px 9px; }
+}
+@media (max-width: 360px) {
+  nav { padding: 0 10px; }
+  nav.show-cta .nav-logo { font-size: 14px; }
+  nav.show-cta .nav-pilot { padding: 0 9px; font-size: 12px; }
+  nav.show-cta .lang-btn { padding: 4px 6px; font-size: 12px; }
+}
 /* WCAG AA kontrasts */
 .section-eyebrow,.benefit-tag,.hiw-num,.api-step-num,.lc-tag.tag-green{color:#0f7a36!important}
 .nav-links a:not(:hover):not(.nav-cta),.lang-btn:not(.active),.footer-copy,.footer-links a:not(:hover){color:#66665f}
@@ -987,6 +1000,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
       <button class="lang-btn" id="btnLV" onclick="setLang('lv')">LV</button>
     </div>
     <a href="#contact" class="btn-primary" data-i18n="nav_cta">Get in touch</a>
+    <a href="#contact" class="nav-pilot" data-i18n="nav_pilot">Request a pilot</a>
   </div>
 </nav>
 
@@ -1618,7 +1632,7 @@ const translations = {
     // Nav
     nav_how: 'How it works',
     nav_pricing: 'Pricing', nav_dash: 'Dashboard', nav_faq: 'FAQ',
-    nav_cta: 'Get in touch',
+    nav_cta: 'Get in touch', nav_pilot: 'Request a pilot',
     supported_by: 'Participant · <a href="https://www.urbanmobility.io" target="_blank" rel="noopener">Urban Mobility Incubator 2026</a> · Supported by EIT Urban Mobility and VEFRESH',
     // Hero
     hero_eyebrow: 'White-label plugin for rider apps',
@@ -1803,7 +1817,7 @@ const translations = {
     // Nav
     nav_how: 'Kā tas darbojas',
     nav_pricing: 'Cenas', nav_dash: 'Vadības panelis', nav_faq: 'BUJ',
-    nav_cta: 'Sazināties',
+    nav_cta: 'Sazināties', nav_pilot: 'Pilotprojekts',
     supported_by: 'Dalībnieks · <a href="https://www.urbanmobility.io" target="_blank" rel="noopener">Urban Mobility Incubator 2026</a> · Atbalsta EIT Urban Mobility un VEFRESH',
     // Hero
     hero_eyebrow: 'White-label spraudnis braucēju lietotnēm',
@@ -2108,6 +2122,20 @@ function setLang(lang) {
 
 // Render from the translation dictionary on load (the dictionary is the source of truth)
 setLang(document.documentElement.lang === 'lv' ? 'lv' : 'en');
+</script>
+<script>
+/* Phones: show the header pilot button between the hero button and the contact form */
+(function () {
+  var nav = document.querySelector('nav'), hero = document.querySelector('.btn-hero'), form = document.getElementById('contact');
+  if (!nav || !hero || !form) return;
+  function upd() {
+    var f = form.getBoundingClientRect();
+    nav.classList.toggle('show-cta', hero.getBoundingClientRect().bottom < 64 && (f.top > innerHeight * 0.6 || f.bottom < 64));
+  }
+  addEventListener('scroll', upd, { passive: true });
+  addEventListener('resize', upd);
+  upd();
+})();
 </script>
 </body>
 </html>
